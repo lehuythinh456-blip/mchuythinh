@@ -12,8 +12,39 @@ export const site = {
   email: "lehuythinh456@gmail.com",
   facebook: "https://www.facebook.com/HuyThinhMC/",
   tiktok: "https://www.tiktok.com/@thinhradio",
+  zalo: "https://zalo.me/0383476528",
   region: "TP. Hồ Chí Minh & toàn quốc",
 };
+
+export type Testimonial = {
+  quote: string;
+  name: string;
+  role: string;
+  placeholder?: boolean;
+};
+
+// Đang chờ nhận xét thật từ khách hàng/đối tác — thay nội dung placeholder bên dưới
+// bằng trích dẫn thật (tin nhắn, email cảm ơn...) khi có, giữ nguyên cấu trúc.
+export const testimonials: Testimonial[] = [
+  {
+    quote: "Đang chờ nhận xét từ đối tác — sẽ cập nhật sớm.",
+    name: "Chưa có nhận xét",
+    role: "",
+    placeholder: true,
+  },
+  {
+    quote: "Đang chờ nhận xét từ đối tác — sẽ cập nhật sớm.",
+    name: "Chưa có nhận xét",
+    role: "",
+    placeholder: true,
+  },
+  {
+    quote: "Đang chờ nhận xét từ đối tác — sẽ cập nhật sớm.",
+    name: "Chưa có nhận xét",
+    role: "",
+    placeholder: true,
+  },
+];
 
 export const stats = [
   { value: "6+", label: "năm BTV / MC Truyền hình - Sự kiện" },
@@ -139,12 +170,12 @@ export const portfolio: PortfolioItem[] = [
     description:
       "Sự kiện thương hiệu của Unilever gắn với mùa FIFA World Cup 2026™, Thịnh đảm nhận vai trò người dẫn chương trình.",
     meta: "Người dẫn chương trình",
-    image: "/images/portfolio/su-kien-unilever-fifa.jpg",
+    image: "/images/portfolio/su-kien-unilever-fifa-3.jpg",
     images: [
-      "/images/portfolio/su-kien-unilever-fifa.jpg",
-      "/images/portfolio/su-kien-unilever-fifa-2.jpg",
       "/images/portfolio/su-kien-unilever-fifa-3.jpg",
       "/images/portfolio/su-kien-unilever-fifa-4.jpg",
+      "/images/portfolio/su-kien-unilever-fifa-2.jpg",
+      "/images/portfolio/su-kien-unilever-fifa.jpg",
     ],
   },
   {
@@ -181,10 +212,10 @@ export const portfolio: PortfolioItem[] = [
     meta: "Ban Giám khảo Vòng Bán kết — Đại học Ngân hàng TP.HCM",
     description:
       "Thịnh được Ban Tổ chức mời làm thành viên Hội đồng Giám khảo Vòng Bán kết cuộc thi Người dẫn chương trình The MC Race 2026, tổ chức tại Trường Đại học Ngân hàng TP.HCM.",
-    image: "/images/portfolio/su-kien-mc-race-2026.jpg",
+    image: "/images/portfolio/su-kien-giam-khao-mc-race-ngan-hang.jpg",
     images: [
-      "/images/portfolio/su-kien-mc-race-2026.jpg",
       "/images/portfolio/su-kien-giam-khao-mc-race-ngan-hang.jpg",
+      "/images/portfolio/su-kien-mc-race-2026.jpg",
     ],
   },
   {
@@ -207,12 +238,11 @@ export const portfolio: PortfolioItem[] = [
     title: "HTV — Lên xe đi người đẹp",
     meta: "MC truyền hình",
     description: "Chương trình truyền hình phát sóng trên HTV, Thịnh tham gia dẫn dắt.",
-    image: "/images/portfolio/su-kien-htv-len-xe.jpg",
+    image: "/images/portfolio/su-kien-htv-len-xe-2.jpg",
     images: [
-      "/images/portfolio/su-kien-htv-len-xe.jpg",
       "/images/portfolio/su-kien-htv-len-xe-2.jpg",
       "/images/portfolio/su-kien-htv-len-xe-3.jpg",
-      "/images/portfolio/su-kien-htv-len-xe-4.jpg",
+      "/images/portfolio/su-kien-htv-len-xe.jpg",
     ],
   },
   {
@@ -337,12 +367,12 @@ export const portfolio: PortfolioItem[] = [
     meta: "Voice off & MC",
     description:
       "Đêm diễn báo cáo tốt nghiệp lớp Đạo diễn sân khấu K7A, Trường Đại học Sân khấu – Điện ảnh TP.HCM, tháng 3/2025. Thịnh đảm nhận voice off và dẫn chương trình.",
-    image: "/images/portfolio/su-kien-ben-doi-doi-nguoi.jpg",
+    image: "/images/portfolio/su-kien-ben-doi-doi-nguoi-4.jpg",
     images: [
+      "/images/portfolio/su-kien-ben-doi-doi-nguoi-4.jpg",
       "/images/portfolio/su-kien-ben-doi-doi-nguoi.jpg",
       "/images/portfolio/su-kien-ben-doi-doi-nguoi-2.jpg",
       "/images/portfolio/su-kien-ben-doi-doi-nguoi-3.jpg",
-      "/images/portfolio/su-kien-ben-doi-doi-nguoi-4.jpg",
     ],
   },
   {
@@ -740,6 +770,7 @@ export const navLinks = [
   { href: "#linh-vuc", label: "Lĩnh vực" },
   { href: "#du-an", label: "Dự án" },
   { href: "#showreel", label: "Showreel" },
+  { href: "#danh-gia", label: "Đánh giá" },
   { href: "#doi-tac", label: "Đối tác" },
   { href: "#thu-vien", label: "Thư viện" },
   { href: "#lien-he", label: "Liên hệ" },
@@ -749,10 +780,16 @@ export type ShowreelItem = {
   title: string;
   /** Google Drive file ID, chia sẻ "Bất kỳ ai có đường liên kết". */
   driveId: string;
+  /** Video đại diện, hiển thị thành ô lớn đầu tiên. */
+  featured?: boolean;
 };
 
 export const showreel: ShowreelItem[] = [
-  { title: "MC cho Sở Công Thương TP.HCM", driveId: "1g4fRUgk6BxOYdHOKtwVMXGnD30qmzHq-" },
+  {
+    title: "MC cho Sở Công Thương TP.HCM",
+    driveId: "1g4fRUgk6BxOYdHOKtwVMXGnD30qmzHq-",
+    featured: true,
+  },
   { title: "Ngày hội Việt – Hàn, ĐSQ Hàn Quốc", driveId: "1oAXs_zhhuQSCo-AL0KjgPQHcaEgvlbCZ" },
   { title: "Hội thảo Đại sứ quán Hàn", driveId: "1HD_kzceYm4KK7VjodLCfg2f7lvbILEBK" },
   { title: "Dẫn dắt vở kịch", driveId: "11qMYR_3cfXrUT5lUiGP_04X8ZbePgNlc" },

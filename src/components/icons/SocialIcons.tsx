@@ -13,3 +13,11 @@ export function TikTokIcon({ className = "size-4" }: { className?: string }) {
     </svg>
   );
 }
+
+export function ZaloIcon({ className = "size-4" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
+      <path d="M12 2C6.48 2 2 5.98 2 10.9c0 2.79 1.45 5.28 3.72 6.93-.12.96-.47 2.26-1.42 3.6a.4.4 0 0 0 .42.62c1.95-.5 3.42-1.38 4.33-2.03a11.9 11.9 0 0 0 2.95.38c5.52 0 10-3.98 10-8.9S17.52 2 12 2Zm-4.55 9.7H6.3V7.9h1.15v2.85h1.9v.95H7.45Zm3.65 0h-1.1V7.9h1.1v3.8Zm4.9 0h-3.7v-.8l2.25-3h-2.1V7.9h3.5v.8l-2.25 3h2.3v.9Z" />
+    </svg>
+  );
+}

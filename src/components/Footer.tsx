@@ -1,6 +1,6 @@
 import { Mail, Phone, MapPin } from "lucide-react";
 import Container from "./Container";
-import { FacebookIcon, TikTokIcon } from "./icons/SocialIcons";
+import { FacebookIcon, TikTokIcon, ZaloIcon } from "./icons/SocialIcons";
 import { navLinks, site } from "@/lib/data";
 
 export default function Footer() {
@@ -15,6 +15,15 @@ export default function Footer() {
             {site.description}
           </p>
           <div className="flex items-center gap-3 pt-2">
+            <a
+              href={site.zalo}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Zalo"
+              className="inline-flex items-center justify-center size-10 rounded-full border border-background/20 hover:border-accent-soft hover:text-accent-soft transition-colors duration-200"
+            >
+              <ZaloIcon className="size-4" />
+            </a>
             <a
               href={site.facebook}
               target="_blank"
