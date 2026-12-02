@@ -82,6 +82,25 @@ export default function MediaModal({
           onClick={(e) => e.stopPropagation()}
         >
           {media.map((item) => {
+            if (item.source === "file") {
+              return (
+                <div key={item.id} className="flex flex-col gap-3">
+                  {item.label ? <span className="text-sm text-white/80">{item.label}</span> : null}
+                  {item.kind === "audio" ? (
+                    <audio controls autoPlay src={item.id} className="w-full" />
+                  ) : (
+                    <video
+                      controls
+                      autoPlay
+                      src={item.id}
+                      className={`mx-auto rounded-2xl bg-black ${item.portrait ? "aspect-[9/16]" : "aspect-video w-full"}`}
+                      style={item.portrait ? { width: "min(100%, calc(70vh * 0.5625))" } : undefined}
+                    />
+                  )}
+                </div>
+              );
+            }
+
             const { embed, open, openLabel } = embedUrls(item);
             const frameTitle = item.label ? `${title} — ${item.label}` : title;
             const frameClass =

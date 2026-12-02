@@ -147,10 +147,10 @@ export type PortfolioItem = {
 };
 
 export type VoiceMedia = {
-  /** Nơi đặt video/file voice. Mặc định là Google Drive. */
-  source?: "drive" | "facebook" | "youtube";
+  /** Nơi đặt video/file voice. Mặc định là Google Drive. "file" = tự host trong public/. */
+  source?: "drive" | "facebook" | "youtube" | "file";
   kind: "video" | "audio";
-  /** Drive: ID file (chia sẻ "Bất kỳ ai có đường liên kết") · YouTube: ID video · Facebook: link đầy đủ của reel/video công khai. */
+  /** Drive: ID file (chia sẻ "Bất kỳ ai có đường liên kết") · YouTube: ID video · Facebook: link đầy đủ của reel/video công khai · file: đường dẫn trong public/ (vd "/audio/ten-file.mp3"). */
   id: string;
   /** Video dọc (reel 9:16): khung phát sẽ cao hơn. */
   portrait?: boolean;
@@ -719,6 +719,7 @@ export const portfolio: PortfolioItem[] = [
     meta: "Voice Talent",
     logo: "/images/partners/masan.png",
     hideInAll: true,
+    media: [{ source: "file", kind: "audio", id: "/audio/masan-group.mp3" }],
   },
 ];
 
