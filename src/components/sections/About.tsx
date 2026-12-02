@@ -4,21 +4,37 @@ import Container from "../Container";
 import SectionHeading from "../SectionHeading";
 import { achievements, bio } from "@/lib/data";
 
-// Ảnh sân khấu NTTU và các chương trình hoạt náo, xen kẽ nhau, trượt từ trái sang phải
-const stagePhotos = [
+type StagePhotoData = {
+  src: string;
+  alt: string;
+  /** Vị trí cắt ảnh (object-position) khi ảnh không cùng tỉ lệ khung, ví dụ ảnh dọc */
+  pos?: string;
+};
+
+// Ảnh sân khấu lớn NTTU và các chương trình hoạt náo, xen kẽ nhau, trượt từ trái sang phải
+const stagePhotos: StagePhotoData[] = [
+  { src: "/images/portfolio/su-kien-nttu-bung-no-01.jpg", alt: "MC Huy Thịnh trên sân khấu Gala Chào Đón Tân Sinh Viên NTTU với dàn đèn và màn hình LED khổng lồ" },
   { src: "/images/portfolio/su-kien-khai-giang-nttu-2.jpg", alt: "MC Huy Thịnh trên sân khấu Khai giảng Đại học Nguyễn Tất Thành" },
+  { src: "/images/portfolio/su-kien-nttu-bung-no-02.jpg", alt: "MC Huy Thịnh trên sân khấu NTTU giữa mưa giấy kim tuyến và hàng nghìn khán giả" },
   { src: "/images/portfolio/su-kien-cali-club.jpg", alt: "MC Huy Thịnh hoạt náo cùng các bạn nhỏ tại sự kiện Cali Club" },
+  { src: "/images/portfolio/su-kien-nttu-bung-no-03.jpg", alt: "Sân khấu NTTU bùng nổ với chùm đèn tím trong nhà thi đấu hàng nghìn chỗ" },
   { src: "/images/portfolio/su-kien-nttu-gala-4.jpg", alt: "MC Huy Thịnh dẫn Gala Chào Đón Tân Sinh Viên NTTU" },
   { src: "/images/portfolio/su-kien-fan-screening-huy-ka.jpg", alt: "MC Huy Thịnh giao lưu và hoạt náo cùng khán giả tại buổi chiếu phim" },
+  { src: "/images/portfolio/su-kien-nttu-bung-no-06.jpg", alt: "MC Huy Thịnh cùng ekip chụp ảnh với hàng nghìn sinh viên sau Gala NTTU" },
+  { src: "/images/portfolio/su-kien-nttu-bung-no-04.jpg", alt: "Toàn cảnh nhà thi đấu NTTU rực sáng đèn sân khấu trong đêm gala" },
   { src: "/images/portfolio/su-kien-nttu-gala-8.jpg", alt: "MC Huy Thịnh hoạt náo cùng hàng nghìn sinh viên tại Gala NTTU" },
   { src: "/images/portfolio/su-kien-cali-club-4.jpg", alt: "MC Huy Thịnh trò chuyện, hoạt náo cùng khán giả nhí" },
+  { src: "/images/portfolio/su-kien-nttu-bung-no-07.jpg", alt: "MC Huy Thịnh cùng khách mời trên sân khấu ngoài trời NTTU trước hàng nghìn sinh viên" },
   { src: "/images/portfolio/su-kien-nttu-gala-2.jpg", alt: "MC Huy Thịnh cùng MC đồng dẫn trên sân khấu Gala NTTU" },
   { src: "/images/portfolio/su-kien-lazada-run.jpg", alt: "MC Huy Thịnh hoạt náo tại giải chạy Lazada Run" },
+  { src: "/images/portfolio/su-kien-nttu-bung-no-09.jpg", pos: "50% 38%", alt: "MC Huy Thịnh dẫn chương trình chào mừng năm học mới 2025-2026 trong khói và ánh đèn xanh" },
   { src: "/images/portfolio/su-kien-nttu-gala-9.jpg", alt: "MC Huy Thịnh dẫn trước hàng nghìn khán giả Gala NTTU" },
+  { src: "/images/portfolio/su-kien-nttu-bung-no-08.jpg", alt: "Biển ánh đèn điện thoại của hàng nghìn sinh viên trong đêm nhạc NTTU" },
+  { src: "/images/portfolio/su-kien-nttu-bung-no-05.jpg", alt: "MC Huy Thịnh dẫn Gala Chào Đón Tân Sinh Viên trước màn hình LED rực cam" },
   { src: "/images/portfolio/su-kien-khai-giang-nttu-4.jpg", alt: "Ekip MC Khai giảng Đại học Nguyễn Tất Thành trên sân khấu" },
 ];
 
-function StagePhoto({ photo, hidden }: { photo: (typeof stagePhotos)[number]; hidden?: boolean }) {
+function StagePhoto({ photo, hidden }: { photo: StagePhotoData; hidden?: boolean }) {
   return (
     <div className="about-item" aria-hidden={hidden || undefined}>
       <Image
@@ -27,6 +43,7 @@ function StagePhoto({ photo, hidden }: { photo: (typeof stagePhotos)[number]; hi
         fill
         sizes="16rem"
         className="object-cover"
+        style={photo.pos ? { objectPosition: photo.pos } : undefined}
         loading="lazy"
       />
     </div>
