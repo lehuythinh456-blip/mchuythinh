@@ -4,18 +4,65 @@ import Container from "../Container";
 import SectionHeading from "../SectionHeading";
 import { achievements, bio } from "@/lib/data";
 
+// Ảnh sân khấu NTTU và các chương trình hoạt náo, xen kẽ nhau, trượt từ trái sang phải
+const stagePhotos = [
+  { src: "/images/portfolio/su-kien-khai-giang-nttu-2.jpg", alt: "MC Huy Thịnh trên sân khấu Khai giảng Đại học Nguyễn Tất Thành" },
+  { src: "/images/portfolio/su-kien-cali-club.jpg", alt: "MC Huy Thịnh hoạt náo cùng các bạn nhỏ tại sự kiện Cali Club" },
+  { src: "/images/portfolio/su-kien-nttu-gala-4.jpg", alt: "MC Huy Thịnh dẫn Gala Chào Đón Tân Sinh Viên NTTU" },
+  { src: "/images/portfolio/su-kien-fan-screening-huy-ka.jpg", alt: "MC Huy Thịnh giao lưu và hoạt náo cùng khán giả tại buổi chiếu phim" },
+  { src: "/images/portfolio/su-kien-nttu-gala-8.jpg", alt: "MC Huy Thịnh hoạt náo cùng hàng nghìn sinh viên tại Gala NTTU" },
+  { src: "/images/portfolio/su-kien-cali-club-4.jpg", alt: "MC Huy Thịnh trò chuyện, hoạt náo cùng khán giả nhí" },
+  { src: "/images/portfolio/su-kien-nttu-gala-2.jpg", alt: "MC Huy Thịnh cùng MC đồng dẫn trên sân khấu Gala NTTU" },
+  { src: "/images/portfolio/su-kien-lazada-run.jpg", alt: "MC Huy Thịnh hoạt náo tại giải chạy Lazada Run" },
+  { src: "/images/portfolio/su-kien-nttu-gala-9.jpg", alt: "MC Huy Thịnh dẫn trước hàng nghìn khán giả Gala NTTU" },
+  { src: "/images/portfolio/su-kien-khai-giang-nttu-4.jpg", alt: "Ekip MC Khai giảng Đại học Nguyễn Tất Thành trên sân khấu" },
+];
+
+function StagePhoto({ photo, hidden }: { photo: (typeof stagePhotos)[number]; hidden?: boolean }) {
+  return (
+    <div className="about-item" aria-hidden={hidden || undefined}>
+      <Image
+        src={photo.src}
+        alt={hidden ? "" : photo.alt}
+        fill
+        sizes="16rem"
+        className="object-cover"
+        loading="lazy"
+      />
+    </div>
+  );
+}
+
 export default function About() {
   return (
     <section id="gioi-thieu" className="py-20 sm:py-28">
-      <Container className="grid gap-14 lg:grid-cols-[0.85fr_1.15fr] lg:items-start">
-        <div className="relative aspect-[4/5] w-full max-w-md justify-self-center overflow-hidden rounded-[1.75rem] border border-border lg:sticky lg:top-28 lg:max-w-none lg:justify-self-start">
-          <Image
-            src="/images/portrait/about.jpg"
-            alt="Chân dung Huy Thịnh"
-            fill
-            sizes="(min-width: 1024px) 32vw, (min-width: 640px) 60vw, 90vw"
-            className="object-cover"
-          />
+      <Container className="grid grid-cols-1 gap-14 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:items-start">
+        <div className="about-media flex w-full min-w-0 max-w-md flex-col gap-4 justify-self-center lg:max-w-none lg:justify-self-start">
+          <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[1.75rem] border border-border">
+            <Image
+              src="/images/portrait/about.jpg"
+              alt="Chân dung Huy Thịnh"
+              fill
+              sizes="(min-width: 1024px) 32vw, (min-width: 640px) 60vw, 90vw"
+              className="object-cover"
+            />
+          </div>
+
+          <div
+            className="about-strip"
+            role="group"
+            aria-label="Hình ảnh trên sân khấu NTTU và các chương trình hoạt náo"
+            style={{ ["--dur" as string]: `${stagePhotos.length * 5}s` }}
+          >
+            <div className="about-track">
+              {stagePhotos.map((photo) => (
+                <StagePhoto key={`a-${photo.src}`} photo={photo} />
+              ))}
+              {stagePhotos.map((photo) => (
+                <StagePhoto key={`b-${photo.src}`} photo={photo} hidden />
+              ))}
+            </div>
+          </div>
         </div>
 
         <div className="flex flex-col gap-10">
