@@ -668,6 +668,7 @@ export const portfolio: PortfolioItem[] = [
     category: "voice-talent",
     title: "Nutrilite",
     meta: "Voice Talent",
+    logo: "/images/partners/nutrilite.png",
     hideInAll: true,
     media: [
       { source: "facebook", kind: "video", id: "https://www.facebook.com/reel/1609689827415294/" },
@@ -762,6 +763,7 @@ export const partnerLogos: Record<string, string> = {
   "WeChoice Awards": "/images/partners/wechoice-weyoung.jpg",
   Droppi: "/images/partners/droppi.jpg",
   "Reflective Learnings": "/images/partners/reflective-learnings.jpg",
+  Nutrilite: "/images/partners/nutrilite.png",
 };
 
 export const navLinks = [
