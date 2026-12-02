@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import { ArrowUpRight, Headphones, Images, Play } from "lucide-react";
 import Container from "../Container";
@@ -12,6 +12,16 @@ import { portfolio, portfolioCategories, type PortfolioCategory, type PortfolioI
 export default function Portfolio() {
   const [active, setActive] = useState<PortfolioCategory | "all">("all");
   const [openItem, setOpenItem] = useState<PortfolioItem | null>(null);
+
+  // Cho phép mục "Lĩnh vực hoạt động" ở trên bấm vào để nhảy xuống đây và tự chọn đúng tab.
+  useEffect(() => {
+    function onSetCategory(event: Event) {
+      const category = (event as CustomEvent<PortfolioCategory>).detail;
+      setActive(category);
+    }
+    window.addEventListener("portfolio:set-category", onSetCategory);
+    return () => window.removeEventListener("portfolio:set-category", onSetCategory);
+  }, []);
 
   // Tab "Tất cả" chỉ hiện các dự án tiêu biểu (thứ tự trong data.ts: mới nhất lên trên);
   // voice talent và livestream bán hàng nằm trong thư mục riêng.
@@ -96,6 +106,29 @@ export default function Portfolio() {
                       <span className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-full bg-black/60 px-3 py-1.5 text-xs font-medium text-white backdrop-blur-sm">
                         <Images className="size-3.5" aria-hidden="true" />
                         {images.length} ảnh
+                      </span>
+                    ) : null}
+                  </div>
+                ) : item.logo ? (
+                  <div className="relative aspect-[4/3] w-full overflow-hidden bg-background-alt">
+                    <div className="absolute inset-0 flex items-center justify-center p-10">
+                      <div className="relative h-full w-full">
+                        <Image
+                          src={item.logo}
+                          alt={item.title}
+                          fill
+                          sizes="(min-width: 1024px) 32vw, (min-width: 640px) 45vw, 90vw"
+                          className="object-contain transition-transform duration-500 group-hover:scale-105"
+                        />
+                      </div>
+                    </div>
+                    {media.length > 0 ? (
+                      <span className="absolute bottom-3 right-3 inline-flex size-10 items-center justify-center rounded-full bg-foreground text-background transition-colors duration-200 group-hover:bg-accent">
+                        {media[0].kind === "video" ? (
+                          <Play className="size-4 translate-x-0.5" aria-hidden="true" fill="currentColor" />
+                        ) : (
+                          <Headphones className="size-4" aria-hidden="true" />
+                        )}
                       </span>
                     ) : null}
                   </div>

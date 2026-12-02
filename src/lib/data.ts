@@ -140,6 +140,8 @@ export type PortfolioItem = {
   images?: string[];
   /** Video / file voice đã lồng tiếng cho thương hiệu; bấm vào thẻ sẽ mở trình phát. */
   media?: VoiceMedia[];
+  /** Logo thương hiệu cho thẻ Voice Talent (khác với `image`/`images`, không đưa vào Lightbox). */
+  logo?: string;
   /** Ẩn khỏi tab "Tất cả", chỉ hiện khi khách mở đúng thư mục (tab) của mục đó. */
   hideInAll?: boolean;
 };
@@ -631,6 +633,7 @@ export const portfolio: PortfolioItem[] = [
     category: "voice-talent",
     title: "Sony Vietnam",
     meta: "Voice Talent",
+    logo: "/images/partners/sony.png",
     hideInAll: true,
     media: [
       { source: "facebook", kind: "video", id: "https://www.facebook.com/reel/1855398595339025/", portrait: true, label: "Khu vực Manifest năm mới" },
@@ -645,6 +648,7 @@ export const portfolio: PortfolioItem[] = [
     category: "voice-talent",
     title: "Zalopay",
     meta: "Voice Talent",
+    logo: "/images/partners/zalopay.png",
     hideInAll: true,
     media: [
       { kind: "video", id: "1d3h1sL5poC_899sKd-aaXCO_043lvMrX" },
@@ -681,6 +685,7 @@ export const portfolio: PortfolioItem[] = [
     category: "voice-talent",
     title: "Nam A Bank",
     meta: "Voice Talent",
+    logo: "/images/partners/nam-a-bank.png",
     hideInAll: true,
     media: [
       { kind: "video", id: "1IYYWvuRVIr6g97Pd1H6o7iexReURWzNv" },
@@ -726,6 +731,7 @@ export const portfolio: PortfolioItem[] = [
     category: "voice-talent",
     title: "Masan Group",
     meta: "Voice Talent",
+    logo: "/images/partners/masan.png",
     hideInAll: true,
   },
 ];
