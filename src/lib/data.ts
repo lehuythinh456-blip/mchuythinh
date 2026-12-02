@@ -786,10 +786,11 @@ export type ShowreelItem = {
 
 export const showreel: ShowreelItem[] = [
   {
-    title: "MC cho Sở Công Thương TP.HCM",
-    driveId: "1g4fRUgk6BxOYdHOKtwVMXGnD30qmzHq-",
+    title: "MC hoạt náo sự kiện",
+    driveId: "1zJOZD5dMphWg57uOXRz90zbymTDBl6WC",
     featured: true,
   },
+  { title: "MC cho Sở Công Thương TP.HCM", driveId: "1g4fRUgk6BxOYdHOKtwVMXGnD30qmzHq-" },
   { title: "Ngày hội Việt – Hàn, ĐSQ Hàn Quốc", driveId: "1oAXs_zhhuQSCo-AL0KjgPQHcaEgvlbCZ" },
   { title: "Hội thảo Đại sứ quán Hàn", driveId: "1HD_kzceYm4KK7VjodLCfg2f7lvbILEBK" },
   { title: "Dẫn dắt vở kịch", driveId: "11qMYR_3cfXrUT5lUiGP_04X8ZbePgNlc" },
