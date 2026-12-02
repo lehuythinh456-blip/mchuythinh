@@ -658,6 +658,7 @@ export const portfolio: PortfolioItem[] = [
     category: "voice-talent",
     title: "We Choice — WeYoung Awards",
     meta: "Voice Talent",
+    logo: "/images/partners/wechoice-weyoung.jpg",
     hideInAll: true,
     media: [
       { source: "facebook", kind: "video", id: "https://www.facebook.com/reel/1379431837019963/" },
@@ -676,6 +677,7 @@ export const portfolio: PortfolioItem[] = [
     category: "voice-talent",
     title: "Mì Cay Seoul",
     meta: "Voice Talent",
+    logo: "/images/partners/mi-cay-seoul.jpg",
     hideInAll: true,
     media: [
       { kind: "video", id: "1WnV4kQm5-C1LSwqGu31Iys6CIpQr5n51", portrait: true },
@@ -695,6 +697,7 @@ export const portfolio: PortfolioItem[] = [
     category: "voice-talent",
     title: "Reflective Learnings",
     meta: "Voice Talent",
+    logo: "/images/partners/reflective-learnings.jpg",
     hideInAll: true,
     media: [
       { kind: "video", id: "1cxOLnMsMFAh3fPXkvoX1V725eUnuCo7D" },
@@ -704,27 +707,10 @@ export const portfolio: PortfolioItem[] = [
     category: "voice-talent",
     title: "Droppi",
     meta: "Voice Talent",
+    logo: "/images/partners/droppi.jpg",
     hideInAll: true,
     media: [
       { kind: "video", id: "1dZJ7xnwZ4YIPQZgBg1hQq6qwMSvAIkTR" },
-    ],
-  },
-  {
-    category: "voice-talent",
-    title: "Bách Gia Trăm Họ (2019)",
-    meta: "Voice Talent",
-    hideInAll: true,
-    media: [
-      { kind: "audio", id: "1FNAU9Vt3Ew_6_Hsg7clBuk8afCu-j9Nw" },
-    ],
-  },
-  {
-    category: "voice-talent",
-    title: "Thu hồi bằng thạc sĩ",
-    meta: "Voice Talent",
-    hideInAll: true,
-    media: [
-      { kind: "audio", id: "1A4abTei8DmyBtoyaDkfySlVzAxSJafXS" },
     ],
   },
   {
@@ -758,6 +744,8 @@ export const partners = [
   "WeChoice Awards",
   "HTV",
   "Shinhan",
+  "Droppi",
+  "Reflective Learnings",
 ];
 
 // Khi có logo chính thức: bỏ file vào public/images/partners/ rồi khai báo ở đây,
@@ -769,6 +757,10 @@ export const partnerLogos: Record<string, string> = {
   Zalopay: "/images/partners/zalopay.png",
   "Masan Group": "/images/partners/masan.png",
   "Nam A Bank": "/images/partners/nam-a-bank.png",
+  "Mì Cay Seoul": "/images/partners/mi-cay-seoul.jpg",
+  "WeChoice Awards": "/images/partners/wechoice-weyoung.jpg",
+  Droppi: "/images/partners/droppi.jpg",
+  "Reflective Learnings": "/images/partners/reflective-learnings.jpg",
 };
 
 export const navLinks = [
