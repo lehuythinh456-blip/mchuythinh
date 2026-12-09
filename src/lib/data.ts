@@ -165,6 +165,35 @@ export const portfolioCategories: { id: PortfolioCategory; label: string }[] = [
   { id: "dao-tao", label: "Giảng dạy" },
 ];
 
+/** Thương hiệu đã đồng hành livestream (theo profile livestream), hiển thị đầu thư mục Livestream. */
+export const livestreamBrands: string[] = [
+  "Lazada",
+  "Shopee",
+  "Samsung",
+  "ASUS",
+  "Epson",
+  "Instax Fujifilm",
+  "Knorr",
+  "Highlands Coffee",
+  "Gờ Café",
+  "Pônnie",
+  "KIDO Group",
+  "SuperSports",
+  "Biti's",
+  "Nguyễn Kim",
+  "Daikin",
+  "Robot",
+  "IMÈNE",
+  "BeeCube",
+  "Bami Home",
+  "Clever Box",
+  "Hanama",
+  "Lazychef",
+  "Bamozo",
+  "Anessa",
+  "Duo&Talent",
+];
+
 export const portfolio: PortfolioItem[] = [
   {
     category: "su-kien",
@@ -531,6 +560,7 @@ export const portfolio: PortfolioItem[] = [
     images: [
       "/images/portfolio/livestream-highland-coffee.jpg",
       "/images/portfolio/livestream-highland-coffee-2.jpg",
+      "/images/portfolio/livestream-highland-coffee-3.jpg",
     ],
   },
   {
@@ -623,6 +653,111 @@ export const portfolio: PortfolioItem[] = [
       "/images/portfolio/livestream-lazada-sieu-live-cong-nghe-3.jpg",
       "/images/portfolio/livestream-lazada-sieu-live-cong-nghe-4.jpg",
     ],
+  },
+  {
+    category: "livestream",
+    title: "Siêu Thị Voucher — Gameshow livestream hằng tuần",
+    meta: "Host Livestream · Gameshow",
+    description:
+      "Gameshow livestream “Siêu Thị Voucher” lên sóng hằng tuần tại trường quay dựng như siêu thị. Thịnh cùng đồng host dẫn dắt các phần chơi và giới thiệu sản phẩm đến người xem.",
+    image: "/images/portfolio/livestream-sieu-thi-voucher.jpg",
+    images: [
+      "/images/portfolio/livestream-sieu-thi-voucher.jpg",
+      "/images/portfolio/livestream-sieu-thi-voucher-2.jpg",
+      "/images/portfolio/livestream-sieu-thi-voucher-3.jpg",
+      "/images/portfolio/livestream-sieu-thi-voucher-4.jpg",
+    ],
+  },
+  // --- Các thẻ livestream dưới đây chỉ hiện trong thư mục Livestream (không đưa lên tab "Tất cả") ---
+  {
+    category: "livestream",
+    title: "Nguyễn Kim x Daikin — Livestream talkshow “Chuyện nhà”",
+    meta: "Host Livestream",
+    description:
+      "Talkshow “Chuyện nhà” phát trực tiếp trên kênh livestream điện máy Nguyễn Kim cùng KOL Châu Muối và khách mời từ Daikin Vietnam: hơn 800K người xem, hơn 1.000 bình luận và hơn 50 phần quà tặng.",
+    image: "/images/portfolio/su-kien-talkshow-nguyen-kim.jpg",
+    images: [
+      "/images/portfolio/su-kien-talkshow-nguyen-kim.jpg",
+      "/images/portfolio/su-kien-talkshow-nguyen-kim-2.jpg",
+      "/images/portfolio/su-kien-daikin-nguyenkim-talkshow-chau-muoi.jpg",
+      "/images/portfolio/su-kien-daikin-nguyenkim-talkshow-chau-muoi-2.jpg",
+      "/images/portfolio/su-kien-daikin-nguyenkim-talkshow-chau-muoi-3.jpg",
+      "/images/portfolio/su-kien-daikin-nguyenkim-talkshow-chau-muoi-4.jpg",
+    ],
+    hideInAll: true,
+  },
+  {
+    category: "livestream",
+    title: "Lazada — LazLive 9.9 Siêu Sale Hàng Hiệu",
+    meta: "Host Livestream",
+    description:
+      "Host phiên LazLive trên kênh Laz Official trong chương trình 9.9 Siêu Sale Hàng Hiệu (9–11 tháng 9): giới thiệu các deal bách hóa, sữa, đồ gia dụng và chốt đơn cùng người xem.",
+    image: "/images/portfolio/livestream-lazada-9-9.jpg",
+    images: [
+      "/images/portfolio/livestream-lazada-9-9.jpg",
+      "/images/portfolio/livestream-lazada-9-9-4.jpg",
+      "/images/portfolio/livestream-lazada-9-9-2.jpg",
+      "/images/portfolio/livestream-lazada-9-9-3.jpg",
+    ],
+    hideInAll: true,
+  },
+  {
+    category: "livestream",
+    title: "Lazada — Talent livestream tại trường quay",
+    meta: "Host Livestream",
+    description:
+      "Từng có 2 năm là Talent độc quyền của Lazada, tham gia các chương trình Laz Đẹp, Supershow, Tiệc Livestream 12.12 và nhiều khung giờ livestream bán hàng.",
+    image: "/images/portfolio/livestream-lazada-truong-quay.jpg",
+    images: [
+      "/images/portfolio/livestream-lazada-truong-quay.jpg",
+      "/images/portfolio/livestream-lazada-truong-quay-2.jpg",
+      "/images/portfolio/livestream-lazada-truong-quay-3.jpg",
+    ],
+    hideInAll: true,
+  },
+  {
+    category: "livestream",
+    title: "ASUS ROG — Livestream laptop gaming",
+    meta: "Host Livestream",
+    description:
+      "Phiên livestream giới thiệu laptop gaming ASUS ROG cùng đồng host ngay tại trường quay, kết hợp trải nghiệm sản phẩm và tương tác với người xem.",
+    image: "/images/portfolio/livestream-asus-rog.jpg",
+    images: [
+      "/images/portfolio/livestream-asus-rog.jpg",
+      "/images/portfolio/livestream-asus-rog-2.jpg",
+    ],
+    hideInAll: true,
+  },
+  {
+    category: "livestream",
+    title: "Gờ Café — Siêu deal livestream",
+    meta: "Host Livestream",
+    description:
+      "Phiên livestream TikTok Shop cho thương hiệu cà phê Gờ Café với chủ đề “Siêu deal livestream”: giới thiệu cà phê, phin pha và phụ kiện, tương tác và chốt đơn trực tiếp.",
+    image: "/images/portfolio/livestream-go-cafe.jpg",
+    hideInAll: true,
+  },
+  {
+    category: "livestream",
+    title: "Robot — Giờ vàng săn sale",
+    meta: "Host Livestream",
+    description:
+      "Phiên livestream TikTok Shop của thương hiệu đồ điện tử Robot trong khung “Giờ vàng săn sale”: giới thiệu loa Bluetooth, sạc dự phòng, tai nghe và chốt các deal ưu đãi chớp nhoáng.",
+    image: "/images/portfolio/livestream-robot.jpg",
+    hideInAll: true,
+  },
+  {
+    category: "livestream",
+    title: "IMÈNE Store — Livestream thời trang nam",
+    meta: "Host Livestream",
+    description:
+      "Livestream TikTok Shop cho thương hiệu thời trang nam IMÈNE: lên đồ trực tiếp, tư vấn size theo chiều cao – cân nặng của khách và chốt deal chớp nhoáng ngay trong phiên live.",
+    image: "/images/portfolio/livestream-imene.jpg",
+    images: [
+      "/images/portfolio/livestream-imene.jpg",
+      "/images/portfolio/livestream-imene-2.jpg",
+    ],
+    hideInAll: true,
   },
   // --- Livestream bán hàng: ẩn khỏi "Tất cả", chỉ hiện khi khách mở thư mục Livestream ---
   { category: "livestream", title: "Host Livestream bán hàng — Shopee", meta: "Host Livestream", hideInAll: true },

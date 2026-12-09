@@ -7,7 +7,13 @@ import Container from "../Container";
 import SectionHeading from "../SectionHeading";
 import Lightbox from "../Lightbox";
 import MediaModal from "../MediaModal";
-import { portfolio, portfolioCategories, type PortfolioCategory, type PortfolioItem } from "@/lib/data";
+import {
+  livestreamBrands,
+  portfolio,
+  portfolioCategories,
+  type PortfolioCategory,
+  type PortfolioItem,
+} from "@/lib/data";
 
 export default function Portfolio() {
   const [active, setActive] = useState<PortfolioCategory | "all">("all");
@@ -75,6 +81,22 @@ export default function Portfolio() {
             </button>
           ))}
         </div>
+
+        {active === "livestream" ? (
+          <div className="flex flex-col gap-3 rounded-2xl border border-border bg-card p-5 sm:p-6">
+            <span className="section-label">Thương hiệu đã đồng hành livestream</span>
+            <ul className="flex flex-wrap gap-2" aria-label="Danh sách thương hiệu đã đồng hành livestream">
+              {livestreamBrands.map((brand) => (
+                <li
+                  key={brand}
+                  className="rounded-full border border-border bg-background px-3.5 py-1.5 text-sm text-foreground-soft"
+                >
+                  {brand}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ) : null}
 
         <div className="grid items-start gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {filtered.map((item) => {
