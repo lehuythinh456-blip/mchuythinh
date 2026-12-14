@@ -680,6 +680,24 @@ export const portfolio: PortfolioItem[] = [
       "/images/portfolio/livestream-sieu-thi-voucher-4.jpg",
     ],
   },
+  {
+    category: "livestream",
+    title: "Talkshow livestream “Đẹp cho đời mình” — Khách mời nghệ sĩ Lộ Lộ",
+    meta: "Host Livestream · Talkshow",
+    description:
+      "Talkshow livestream “Đẹp cho đời mình” với sự góp mặt của khách mời nghệ sĩ Lộ Lộ. Thịnh dẫn dắt chương trình tại trường quay phông xanh, trò chuyện và tương tác trực tiếp cùng khán giả.",
+    image: "/images/portfolio/livestream-dep-cho-doi-minh.jpg",
+    images: [
+      "/images/portfolio/livestream-dep-cho-doi-minh.jpg",
+      "/images/portfolio/livestream-dep-cho-doi-minh-2.jpg",
+      "/images/portfolio/livestream-dep-cho-doi-minh-3.jpg",
+      "/images/portfolio/livestream-dep-cho-doi-minh-4.jpg",
+      "/images/portfolio/livestream-dep-cho-doi-minh-5.jpg",
+      "/images/portfolio/livestream-dep-cho-doi-minh-6.jpg",
+      "/images/portfolio/livestream-dep-cho-doi-minh-7.jpg",
+      "/images/portfolio/livestream-dep-cho-doi-minh-8.jpg",
+    ],
+  },
   // --- Các thẻ livestream dưới đây chỉ hiện trong thư mục Livestream (không đưa lên tab "Tất cả") ---
   {
     category: "livestream",
