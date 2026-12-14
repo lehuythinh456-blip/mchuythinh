@@ -1,8 +1,9 @@
 export const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || "https://mchuythinh.com";
+  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || "https://mchuythinh-preview.vercel.app";
 
 export const site = {
   name: "Huy Thịnh",
+  legalName: "Lê Huy Thịnh",
   role: "MC / Host Livestream / Voice Talent",
   tagline: "Chuyên nghiệp trên sóng, tự nhiên trên sân khấu, cuốn hút trên từng khung hình",
   description:
@@ -223,6 +224,9 @@ export const portfolio: PortfolioItem[] = [
       "/images/portfolio/su-kien-cali-club-5.jpg",
       "/images/portfolio/su-kien-cali-club-6.jpg",
       "/images/portfolio/su-kien-cali-club-7.jpg",
+      "/images/portfolio/su-kien-cali-club-8.jpg",
+      "/images/portfolio/su-kien-cali-club-9.jpg",
+      "/images/portfolio/su-kien-cali-club-10.jpg",
     ],
   },
   {
@@ -288,6 +292,10 @@ export const portfolio: PortfolioItem[] = [
       "/images/portfolio/su-kien-dat-vinh-tien-20-nam-3.jpg",
       "/images/portfolio/su-kien-dat-vinh-tien-20-nam-4.jpg",
       "/images/portfolio/su-kien-dat-vinh-tien-20-nam-5.jpg",
+      "/images/portfolio/su-kien-dat-vinh-tien-20-nam-6.jpg",
+      "/images/portfolio/su-kien-dat-vinh-tien-20-nam-7.jpg",
+      "/images/portfolio/su-kien-dat-vinh-tien-20-nam-8.jpg",
+      "/images/portfolio/su-kien-dat-vinh-tien-20-nam-9.jpg",
     ],
   },
   {
@@ -374,6 +382,10 @@ export const portfolio: PortfolioItem[] = [
       "/images/portfolio/su-kien-fashion-show-4.jpg",
       "/images/portfolio/su-kien-fashion-show-5.jpg",
       "/images/portfolio/su-kien-fashion-show-6.jpg",
+      "/images/portfolio/su-kien-fashion-show-7.jpg",
+      "/images/portfolio/su-kien-fashion-show-8.jpg",
+      "/images/portfolio/su-kien-fashion-show-9.jpg",
+      "/images/portfolio/su-kien-fashion-show-10.jpg",
     ],
   },
   {
@@ -787,6 +799,9 @@ export const portfolio: PortfolioItem[] = [
     hideInAll: true,
     media: [
       { kind: "video", id: "1d3h1sL5poC_899sKd-aaXCO_043lvMrX" },
+      { kind: "video", id: "1p0KceFHt_NjE6EodE7TIJ5enwr4JI-sz", portrait: true, label: "TVC bản dọc" },
+      { kind: "video", id: "17e3ijm1WACZREv3aTI5YvdNL09SPTmd0", label: "TVC bản ngang" },
+      { kind: "video", id: "1dgXh4dl4yZNZ8irkAEq5GAKiDk_RW9Ve", label: "TVC bản mở rộng" },
     ],
   },
   {

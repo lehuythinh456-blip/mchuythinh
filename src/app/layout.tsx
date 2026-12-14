@@ -19,6 +19,29 @@ const inter = Inter({
 
 const title = `${site.name} — ${site.role}`;
 
+const personSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: site.legalName,
+  alternateName: site.name,
+  jobTitle: site.role,
+  description: site.description,
+  url: siteUrl,
+  image: `${siteUrl}/images/portrait/hero.jpg`,
+  email: site.email,
+  telephone: "+84383476528",
+  sameAs: [site.facebook, site.tiktok],
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Thành phố Hồ Chí Minh",
+    addressCountry: "VN",
+  },
+  worksFor: {
+    "@type": "Organization",
+    name: "Tự do (Freelance)",
+  },
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
@@ -64,6 +87,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="vi" className={`${playfair.variable} ${inter.variable} h-full antialiased`}>
+      <head>
+        <script
+          type="application/ld+json"
+          // eslint-disable-next-line react/no-danger
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
+        />
+      </head>
       <body className="min-h-full flex flex-col bg-background text-foreground">
         <Header />
         <main className="flex-1">{children}</main>
