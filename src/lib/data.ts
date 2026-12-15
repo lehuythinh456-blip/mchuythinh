@@ -932,6 +932,15 @@ export const partnerLogos: Record<string, string> = {
   Droppi: "/images/partners/droppi.jpg",
   "Reflective Learnings": "/images/partners/reflective-learnings.jpg",
   Nutrilite: "/images/partners/nutrilite.png",
+  Unilever: "/images/partners/unilever.png",
+  Epson: "/images/partners/epson.png",
+  Daikin: "/images/partners/daikin.png",
+  ASUS: "/images/partners/asus.png",
+  Knorr: "/images/partners/knorr.png",
+  Shinhan: "/images/partners/shinhan.png",
+  HTV: "/images/partners/htv.png",
+  "Nguyễn Kim": "/images/partners/nguyen-kim.png",
+  "Highlands Coffee": "/images/partners/highlands-coffee.png",
 };
 
 export const navLinks = [
