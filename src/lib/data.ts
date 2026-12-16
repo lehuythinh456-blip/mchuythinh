@@ -890,6 +890,14 @@ export const portfolio: PortfolioItem[] = [
     hideInAll: true,
     media: [{ source: "file", kind: "audio", id: "/audio/masan-group.mp3" }],
   },
+  {
+    category: "voice-talent",
+    title: "CJ Foods — Ohya!",
+    meta: "Voice Talent",
+    logo: "/images/partners/cj-foods-ohya.jpg",
+    hideInAll: true,
+    media: [{ source: "file", kind: "video", id: "/video/cj-foods-ohya.mp4", portrait: true }],
+  },
 ];
 
 export const partners = [
@@ -916,6 +924,7 @@ export const partners = [
   "Shinhan",
   "Droppi",
   "Reflective Learnings",
+  "CJ Foods",
 ];
 
 // Khi có logo chính thức: bỏ file vào public/images/partners/ rồi khai báo ở đây,
